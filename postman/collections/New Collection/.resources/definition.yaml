@@ -1,0 +1,6 @@
+$kind: collection
+name: New Collection
+auth:
+  - id: c02499d3-7341-4f7f-b013-7b19b47f2301
+    type: bearer
+    name: Bearer Token

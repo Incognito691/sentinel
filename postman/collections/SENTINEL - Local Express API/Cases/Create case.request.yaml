@@ -1,0 +1,16 @@
+$kind: http-request
+description: Create a new case. Protected route.
+url: "{{baseUrl}}/api/v1/cases"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "title": "Unauthorized access attempt",
+      "description": "Multiple failed login attempts detected for user X.",
+      "severity": "high",
+      "tags": ["auth", "security"]
+    }
+order: 2000

@@ -1,0 +1,9 @@
+$kind: http-request
+description: Delete a case by id. Replace :id. Protected route.
+url: "{{baseUrl}}/api/v1/cases/:id"
+method: DELETE
+headers:
+  Content-Type: application/json
+pathVariables:
+  id: ""
+order: 5000

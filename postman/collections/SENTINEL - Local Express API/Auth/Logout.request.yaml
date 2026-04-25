@@ -1,0 +1,8 @@
+$kind: http-request
+description: Clears refresh token cookie server-side.
+url: "{{baseUrl}}/api/v1/auth/logout"
+method: POST
+body:
+  type: json
+  content: ""
+order: 4000

@@ -1,0 +1,9 @@
+$kind: http-request
+description: Get a case by id. Replace :id with the case id. Protected route.
+url: "{{baseUrl}}/api/v1/cases/:id"
+method: GET
+headers:
+  Content-Type: application/json
+pathVariables:
+  id: ""
+order: 3000

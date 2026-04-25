@@ -1,0 +1,8 @@
+$kind: http-request
+description: Uses cookie-based refresh token (HttpOnly cookie). In Postman ensure Cookies are enabled and the refresh cookie is stored. Returns a new accessToken in JSON.
+url: "{{baseUrl}}/api/v1/auth/refresh"
+method: POST
+body:
+  type: json
+  content: ""
+order: 3000

@@ -1,0 +1,7 @@
+$kind: http-request
+description: Get all cases. Protected — uses Bearer token from collection folder variable {{accessToken}}.
+url: "{{baseUrl}}/api/v1/cases"
+method: GET
+headers:
+  Content-Type: application/json
+order: 1000

@@ -1,0 +1,7 @@
+$kind: http-request
+description: Returns current user profile. Protected route — provide Bearer token.
+url: "{{baseUrl}}/api/v1/auth/me"
+method: GET
+headers:
+  Content-Type: application/json
+order: 5000
