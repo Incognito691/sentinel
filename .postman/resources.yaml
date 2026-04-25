@@ -1,0 +1,13 @@
+# Use this workspace to collaborate
+workspace:
+  id: 7de2514b-3398-4f98-8a5d-0d6426993fcf
+
+cloudResources:
+  collections:
+    ../postman/collections/SENTINEL - Local Express API: 9404eaec-7578-4e5d-a2f4-b463e6a07614
+
+# All resources in the `postman/` folder are automatically registered in Local View.
+# Point to additional files outside the `postman/` folder to register them individually. Example:
+#localResources:
+#  collections:
+#    - ../tests/E2E Test Collection/
